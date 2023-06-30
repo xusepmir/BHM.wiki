@@ -1,9 +1,9 @@
 # robots.txt by Josep Espinós <br>
-# https://user-agents.net/ (gran cantidad de bots)
-# Si esta crawleando nuestra web es que accepta los terminos y condiciones.
-# "Pagina condiciones".
+# https://user-agents.net/ (gran cantidad de bots)<br>
+# Si esta crawleando nuestra web es que accepta los terminos y condiciones.<br>
+# "Pagina condiciones".<br>
 
-User-agent: *
+User-agent: * <br>
 Crawl-Delay: 10
 
 # Per si cal.
