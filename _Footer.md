@@ -1,0 +1,1 @@
+Follow me on linkedin : https://www.linkedin.com/in/%F0%9F%93%8Cjosep-espin%C3%B3s-barber-695b9a268/
