@@ -4,7 +4,8 @@
 # "Pagina condiciones".<br>
 
 User-agent: * <br>
-Crawl-Delay: 10
+Crawl-Delay: 10<br>
+<br>
 
 # Per si cal.
 Disallow: /IMAGES/
