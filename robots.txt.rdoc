@@ -1,4 +1,4 @@
-# robots.txt by Josep Espinós
+# robots.txt by Josep Espinós <br>
 # https://user-agents.net/ (gran cantidad de bots)
 # Si esta crawleando nuestra web es que accepta los terminos y condiciones.
 # "Pagina condiciones".
